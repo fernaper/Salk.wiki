@@ -1,0 +1,57 @@
+# Motivación
+
+Existen aplicaciones para aprender diversos idiomas como Duolingo<sup>1</sup> o Babbel<sup>2</sup>. No obstante, en una sociedad en la que todo el mundo rema hacia la inclusión social de las personas, es un hecho que el conocimiento de lenguaje de signos está limitado a una minoría preocupante. Si salimos al mercado, existen pocas soluciones para este problema, y la mayoría de ellas presentan únicamente cursos online o físicos que no son cómodos y asequibles para la gente de a pie. Es por eso que el objetivo es hacer del aprendizaje de la lengua de signos algo que cualquiera pueda hacer en cualquier sitio y en cualquier momento.
+
+El objetivo de este proyecto es crear una aplicación móvil para aprender, escalonadamente, el lenguaje de signos alfabético. En un principio sólo contemplará esta modalidad de lenguaje de signos ya que es la más universal, dado que la mayoría de los países tienen su propia variante vinculada al idioma hablado.
+
+# Funcionalidades:
+
+* Aprendizaje incremental. Basado en niveles que irán desde lo más sencillo, hasta lo más complejo tomando como referencia aspectos como la longitud de la frase, la dificultad de representar cada letra, el tiempo para gesticular, así como las ayudas visuales que pueden estar o no presentes.
+* Identificación y procesamiento de los signos alfabéticos en tiempo real. El usuario obtendrá una respuesta instantánea una vez ha reproducido el signo delante de la cámara. La aplicación proveerá al usuario feedback sobre su desempeño.
+* Seguimiento del progreso de cada usuario. De esta forma, se recomendarán palabras o frases acorde a su nivel.
+* Compartir resultados y logros en redes sociales.
+* Traductor a lenguaje de signos integrado.
+* Realización de cursos oficiales con certificados reconocidos.
+
+# Tecnologías:
+
+* **Elasticsearch**<sup>3</sup>: Se utilizará Elasticsearch como base de datos dada su rapidez para realizar las búsquedas. Es un tipo de base de datos no SQL orientada a sistemas distribuidos que utiliza índices Lucene como motor de búsqueda (gracias a ello elastic busca más rápido). Su utilización es para asegurar una fácil escalabilidad a la hora de integrar más idiomas u otras mejoras a la aplicación. Por último, si en un futuro se quisiera extender la funcionalidad de la aplicación y tener en cuenta el análisis léxico, elastic proporciona muchas herramientas para dicha tarea.
+
+* **Python**<sup>4</sup>: Se utilizará Python para el desarrollo del Backend correspondiente al sistema de detección de signos. A su vez se hará uso de librerías existentes que facilitan dicha tarea, por ejemplo, SLR Alphabet Recognizer, la cual ofrece la posibilidad de entrenar modelos exclusivamente pensados para la tarea de reconocimiento de signos.
+Además, se tendrá acceso a estas funcionalidades por medio de una API Rest diseñada mediante Flask.
+
+* **Android (Java)**<sup>5</sup>: Se implementará la aplicación sobre Android haciendo uso de Android Studio para la realización de la aplicación móvil. Será necesaria la utilización de AsyncTask para realizar la conexión con la API mencionada previamente.
+
+* **Heroku**<sup>6</sup>: Se espera utilizar esta plataforma para montar de manera completamente gratuita la API Rest programada en Python.
+
+* **Moqups**<sup>7</sup>: Se utilizará esta plataforma para realizar mockups acerca del diseño de la aplicación.
+
+* **GitHub**<sup>8</sup>: Se utilizará GitHub como sistema de control de versiones, así como los “Projects” del mismo para llevar un control específico de cada tarea. También se hará uso de las “Issues” (asociado al panel de “Projects”).
+Por último, se llevará un mejor control realizando múltiples ramas en la plataforma. Todo esto con el fin de poder programar y diseñar la aplicación de la forma más eficiente, estable y evitando conflictos.
+
+# Tareas por hitos
+
+tareas por hitos...
+
+# Análisis básico de riesgos
+
+análisis básico de riesgos...
+
+# Referencias
+
+[1] Duolingo. (2019). Aprende un idioma completamente gratis. [online] Available at: https://es.duolingo.com/ [Accessed 21 Feb. 2019].
+
+[2] Es.babbel.com. (2019). Learn Spanish, French or Other Languages Online - Babbel.com. [online] Available at: https://es.babbel.com/ [Accessed 21 Feb. 2019].
+
+[3] Elastic.co. (2019). Open Source Search & Analytics · Elasticsearch | Elastic. [online] Available at: 
+    https://www.elastic.co/ [Accessed 21 Feb. 2019].
+
+[4] Python.org. (2019). Welcome to Python.org. [online] Available at: https://www.python.org/ [Accessed 21 Feb. 2019].
+
+[5] Android Developers. (2019). Android Developers. [online] Available at: https://developer.android.com/ [Accessed 21 Feb. 2019].
+
+[6] Heroku.com. (2019). Cloud Application Platform | Heroku. [online] Available at: https://www.heroku.com/ [Accessed 21 Feb. 2019].
+
+[7] Moqups.com. (2019). Online Mockup, Wireframe & UI Prototyping Tool · Moqups. [online] Available at: https://moqups.com/ [Accessed 21 Feb. 2019].
+
+[8] GitHub. (2019). Build software better, together. [online] Available at: https://github.com/ [Accessed 21 Feb. 2019].

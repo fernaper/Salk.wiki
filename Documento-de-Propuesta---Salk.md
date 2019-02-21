@@ -17,21 +17,54 @@ El objetivo de este proyecto es crear una aplicación móvil para aprender, esca
 
 * **Elasticsearch**<sup>3</sup>: Se utilizará Elasticsearch como base de datos dada su rapidez para realizar las búsquedas. Es un tipo de base de datos no SQL orientada a sistemas distribuidos que utiliza índices Lucene como motor de búsqueda (gracias a ello elastic busca más rápido). Su utilización es para asegurar una fácil escalabilidad a la hora de integrar más idiomas u otras mejoras a la aplicación. Por último, si en un futuro se quisiera extender la funcionalidad de la aplicación y tener en cuenta el análisis léxico, elastic proporciona muchas herramientas para dicha tarea.
 
-* **Python**<sup>4</sup>: Se utilizará Python para el desarrollo del Backend correspondiente al sistema de detección de signos. A su vez se hará uso de librerías existentes que facilitan dicha tarea, por ejemplo, [SLR Alphabet Recognizer](https://github.com/fernaper/Salk/wiki/Reconocimiento-de-se%C3%B1as), la cual ofrece la posibilidad de entrenar modelos exclusivamente pensados para la tarea de reconocimiento de signos.
+* **Python**<sup>4</sup>: Se utilizará Python para el desarrollo del Backend correspondiente al sistema de detección de signos. A su vez se hará uso de librerías existentes que facilitan dicha tarea, por ejemplo, SLR Alphabet Recognizer, la cual ofrece la posibilidad de entrenar modelos exclusivamente pensados para la tarea de reconocimiento de signos.
 Además, se tendrá acceso a estas funcionalidades por medio de una API Rest diseñada mediante Flask.
 
 * **Android (Java)**<sup>5</sup>: Se implementará la aplicación sobre Android haciendo uso de Android Studio para la realización de la aplicación móvil. Será necesaria la utilización de AsyncTask para realizar la conexión con la API mencionada previamente.
 
-* **Heroku**<sup>6</sup>: Se espera utilizar esta plataforma para montar de manera completamente gratuita la API Rest programada en Python.
+* **Heroku**<sup>6</sup>: Se espera utilizar esta plataforma para montar de manera completamente gratuita la API Rest y la red neuronal programadas en Python.
 
 * **Moqups**<sup>7</sup>: Se utilizará esta plataforma para realizar mockups acerca del diseño de la aplicación.
 
 * **GitHub**<sup>8</sup>: Se utilizará GitHub como sistema de control de versiones, así como los “Projects” del mismo para llevar un control específico de cada tarea. También se hará uso de las “Issues” (asociado al panel de “Projects”).
 Por último, se llevará un mejor control realizando múltiples ramas en la plataforma. Todo esto con el fin de poder programar y diseñar la aplicación de la forma más eficiente, estable y evitando conflictos.
 
-# Tareas por hitos
+* **RaspBerry Pi**: Se utilizará para almacenar la base de datos del sistema.
 
-tareas por hitos...
+# Planificación
+Se describirá la planificación inicial en dos hitos.
+## Hito 1:
+En primer lugar, se establece como primer hito la realización de la propuesta del proyecto, así como la presentación de la misma. Para ello se proponen varias tareas:
+* Investigación sobre posibles proyectos a llevar a cabo
+* Investigación sobre tecnologías apropiadas para el proyecto
+* Elaboración de la propuesta inicial de desarrollo
+* Creación de mockups para el diseño de la interfaz de una aplicación
+* Realización de una presentación para exponer el proyecto
+
+
+## Hito 2:
+Este segundo hito concluirá con la entrega de un prototipo de la aplicación. Se dividirá en las siguientes tareas:
+
+### Configuración de un servidor
+Se utilizará Heroku para la configuración del servidor. A partir de aquí se implementarán todas las configuraciones necesarias para utilización del sistema en el servidor.
+
+### Implementación de la base de datos Elasticsearch en un servidor
+Se realizará una instalación de Elasticsearch en el servidor y se implementarán las consultas necesarias para obtener los datos siempre que sea necesario. Las subtareas son las siguientes:
+* Instalación de ElasticSearch en el servidor
+* Configuración de ElasticSearch
+* Creación de las queries que sean necesarias
+
+### Implementación de una red neuronal para el reconocimiento de signos
+Se implementará y entrenará una red neuronal para reconocer los signos de una imagen sacada por la cámara de un dispositivo móvil. Para ello se realizarán las siguientes subtareas
+
+### Creación de las API Rest para comunicar servidores con la aplicación
+
+### Creación de una aplicación Android para la interacción del usuario con el sistema
+Se implementará una aplicación en Android encargada de proponer palabras al usuario y capturar los signos realizados para comprobar, mediante la red neuronal, si acierta.
+* Diseño base de la aplicación, según los mockups
+* Mostrar palabras obtenidas de la base de datos mediante una API Rest
+* Capturar las imágenes en tiempo real
+* Enviar las imágenes a la red neuronal mediante una API Rest
 
 # Análisis básico de riesgos
 

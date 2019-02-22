@@ -66,7 +66,7 @@ Se utilizará Heroku y/o una Raspberry Pi para la configuración del servidor. A
 
 Se realizará una instalación de Elasticsearch en el servidor y se implementarán las consultas necesarias para obtener los datos siempre que sea necesario. Las subtareas son las siguientes:
 * Instalación de ElasticSearch en el servidor
-* Configuración de ElasticSearch
+* Configuración de Elasticsearch
 * Creación de las consultas que sean necesarias
 
 #### Implementación de una red neuronal para el reconocimiento de signos

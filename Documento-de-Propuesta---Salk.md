@@ -39,8 +39,11 @@ Por último, se llevará un mejor control realizando múltiples ramas en la plat
 
 # Planificación
 
-Se describirá la planificación inicial en dos hitos.
-## Hito 1:
+Se describirá la planificación del proyecto, separando hitos y análisis de riesgo en dos secciones diferentes.
+
+## Tareas por hitos
+### Hito 1:
+
 En primer lugar, se establece como primer hito la realización de la propuesta del proyecto, así como la presentación de la misma. Para ello se proponen varias tareas:
 * Investigación sobre posibles proyectos a llevar a cabo
 * Investigación sobre tecnologías apropiadas para el proyecto
@@ -49,21 +52,25 @@ En primer lugar, se establece como primer hito la realización de la propuesta d
 * Realización de una presentación para exponer el proyecto
 
 
-## Hito 2:
+### Hito 2:
+
 Este segundo hito concluirá con la entrega de un prototipo de la aplicación. Se dividirá en las siguientes tareas:
 
-### Configuración de un servidor
+#### Configuración de un servidor
+
 Se utilizará Heroku y/o una Raspberry Pi para la configuración del servidor. A partir de aquí se implementarán todas las configuraciones necesarias para utilización del sistema en el servidor. Las subtareas serán:
 * Configuración del servidor e instalación de las dependencias necesarias.
 * Configurar el router para poder establecer conexión
 
-### Implementación de la base de datos Elasticsearch en un servidor
+#### Implementación de la base de datos Elasticsearch en un servidor
+
 Se realizará una instalación de Elasticsearch en el servidor y se implementarán las consultas necesarias para obtener los datos siempre que sea necesario. Las subtareas son las siguientes:
 * Instalación de ElasticSearch en el servidor
 * Configuración de ElasticSearch
 * Creación de las consultas que sean necesarias
 
-### Implementación de una red neuronal para el reconocimiento de signos
+#### Implementación de una red neuronal para el reconocimiento de signos
+
 Se implementará y entrenará una red neuronal para reconocer los signos de una imagen sacada por la cámara de un dispositivo móvil. Para ello se realizarán las siguientes subtareas:
 * Instalación de librerías necesarias para ejecutar la red neuronal
 * Entrenamiento de la red neuronal
@@ -71,13 +78,15 @@ Se implementará y entrenará una red neuronal para reconocer los signos de una 
 
 Cabe mencionar que tanto en entrenamiento como el testeo son tareas que es posible que se tengan que repetir en varias ocasiones.
 
-### Creación de las API Rest para comunicar servidores con la aplicación
+#### Creación de las API Rest para comunicar servidores con la aplicación
+
 Se implementarán 2 API's. Una de ellas se encargará de recibir las llamadas a la base de datos. La otra se encargará de comunicar la aplicación Android con la red neuronal. Además, si es necesario hacer alguna llamada a la API de la base de datos, se realizará mediante esta API. Para ello se realizarán las siguientes subtareas
 * Implementación de la API de la base de datos
 * Implementación de la API
  
 
-### Creación de una aplicación Android para la interacción del usuario con el sistema
+#### Creación de una aplicación Android para la interacción del usuario con el sistema
+
 Se implementará una aplicación en Android encargada de proponer palabras al usuario y capturar los signos realizados para comprobar, mediante la red neuronal, si acierta.
 * Diseño base de la aplicación, según los mockups
 * Mostrar palabras obtenidas de la base de datos mediante una API Rest
@@ -85,19 +94,23 @@ Se implementará una aplicación en Android encargada de proponer palabras al us
 * Enviar las imágenes a la red neuronal mediante una API Rest
 
 
-# Análisis básico de riesgos
+## Análisis básico de riesgos
 
 Se han detectado posibles riesgos a la hora del desarrollo y seguimiento del proyecto, para cada riesgo se le asigna una estimación de la probabilidad de aparición (así como el impacto del mismo) y posibles soluciones. Los riesgos son diferenciados en tres apartados:
-## Riesgos de planificación:
+
+### Riesgos de planificación:
+
 * **Algún miembro del grupo abandona el proyecto**. Se prevé que tenga una baja posibilidad de aparición baja, aunque con un impacto muy alto. En caso de que suceda, se requeriría que el resto de integrantes realicen las tareas de dicho miembro. Esto incluye la posibilidad de retrasos en los hitos.
 * **Retrasos o problemas con el desarrollo**. Se estima una probabilidad de aparición media, con un impacto medio/alto. En este caso, se priorizarían aquellas funcionalidades fundamentales para la aplicación, de modo que funcione bien aunque posea menos funcionalidades.
 
-## Riesgos de desarrollo:
+### Riesgos de desarrollo:
+
 * **Red neuronal no detecte correctamente los signos**. Se intuye una probabilidad de aparición media, con un impacto medio/alto. Para afrontar este riesgo, en primera instancia se reemplazaría o aumentaría el dataset de entrenamiento y se volvería a entrenar.
 
-## Riesgo de prestaciones:
+### Riesgo de prestaciones:
+
 * **Servidor Heroku insuficiente**. Se prevé una alta probabilidad de aparición, con un impacto medio/bajo. Se cree que el servidor cloud Heroku no satisface los requisitos necesarios para trabajar con la red neuronal de reconocimiento de signos, por tanto, en caso afirmativo se utilizará un ordenador propio como servidor para almacenar dicha red neuronal.
-* **RaspBerry Pi insuficiente**. Se estima baja probabilidad de aparición con un impacto medio. En caso de que la RaspBerry no sea capaz de soportar la base de datos en Elasticsearch y sus correspondientes llamadas, se plantean dos opciones, por un lado utilizar el mismo servidor propuesto en el riesgo anterior, y, si el ordenador no soporta ambos servicios, hacer uso de los servicios gratuitos de AWS.
+* **RaspBerry Pi insuficiente**. Se estima baja probabilidad de aparición con un impacto medio. En caso de que la RaspBerry no sea capaz de soportar la base de datos en Elasticsearch y sus correspondientes llamadas, se plantean dos opciones, por un lado utilizar el mismo servidor propuesto en el riesgo anterior, y, si el ordenador no soporta ambos servicios, hacer uso de los servicios gratuitos de AWS<sup>9</sup>.
 
 
 # Referencias
@@ -118,3 +131,5 @@ Se han detectado posibles riesgos a la hora del desarrollo y seguimiento del pro
 [7] Moqups.com. (2019). Online Mockup, Wireframe & UI Prototyping Tool · Moqups. [online] Available at: https://moqups.com/ [Accessed 21 Feb. 2019].
 
 [8] GitHub. (2019). Build software better, together. [online] Available at: https://github.com/ [Accessed 21 Feb. 2019].
+
+[9] Amazon Web Services (2019). AWS | Cloud computing - Servicios de informática en la nube Available at: https://aws.amazon.com/es/ [Accessed 22 Feb. 2019]

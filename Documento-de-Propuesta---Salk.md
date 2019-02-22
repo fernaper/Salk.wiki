@@ -82,7 +82,7 @@ Cabe mencionar que tanto en entrenamiento como el testeo son tareas que es posib
 
 Se implementarán 2 API's. Una de ellas se encargará de recibir las llamadas a la base de datos. La otra se encargará de comunicar la aplicación Android con la red neuronal. Además, si es necesario hacer alguna llamada a la API de la base de datos, se realizará mediante esta API. Para ello se realizarán las siguientes subtareas
 * Implementación de la API de la base de datos
-* Implementación de la API
+* Implementación de la API de la red neuronal
  
 
 #### Creación de una aplicación Android para la interacción del usuario con el sistema

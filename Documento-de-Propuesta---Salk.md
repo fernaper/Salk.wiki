@@ -92,6 +92,7 @@ Se implementará una aplicación en Android encargada de proponer palabras al us
 * Mostrar palabras obtenidas de la base de datos mediante una API Rest
 * Capturar las imágenes en tiempo real
 * Enviar las imágenes a la red neuronal mediante una API Rest
+* Realizar la comprobación de si una palabra se escribe correctamente o no
 
 
 ## Análisis básico de riesgos

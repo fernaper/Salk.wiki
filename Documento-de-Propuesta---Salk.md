@@ -74,9 +74,9 @@ Se han detectado posibles riesgos a la hora del desarrollo y seguimiento del pro
 * **Retrasos o problemas con el desarrollo**. Se estima una probabilidad de aparición media, con un impacto medio/alto. En este caso, se priorizarían aquellas funcionalidades fundamentales para la aplicación, de modo que funcione bien aunque posea menos funcionalidades.
 
 ## Riesgos de desarrollo:
-* **Red neuronal no detecte correctamente los signos**. Se intuye una probabilidad de aparición media, con un impacto medio/alto. Para afrontar este riesgo, en primera instancia se reemplazaría o aumentaría el dataset de entrenamiento. Si no fuese suficiente estamos jodidos.
+* **Red neuronal no detecte correctamente los signos**. Se intuye una probabilidad de aparición media, con un impacto medio/alto. Para afrontar este riesgo, en primera instancia se reemplazaría o aumentaría el dataset de entrenamiento y se volvería a entrenar.
 
-## Riesgo de algo:
+## Riesgo de prestaciones:
 * **Servidor Heroku insuficiente**. Se prevé una alta probabilidad de aparición, con un impacto medio/bajo. Se cree que el servidor cloud Heroku no satisface los requisitos necesarios para trabajar con la red neuronal de reconocimiento de signos, por tanto, en caso afirmativo se utilizará un ordenador propio como servidor para almacenar dicha red neuronal.
 * **RaspBerry Pi insuficiente**. Se estima baja probabilidad de aparición con un impacto medio. En caso de que la RaspBerry no sea capaz de soportar la base de datos en Elasticsearch y sus correspondientes llamadas, se plantean dos opciones, por un lado utilizar el mismo servidor propuesto en el riesgo anterior, y, si el ordenador no soporta ambos servicios, hacer uso de los servicios gratuitos de AWS.
 

@@ -2,8 +2,11 @@
 
 Existen aplicaciones para aprender diversos idiomas como Duolingo<sup>1</sup> o Babbel<sup>2</sup>. No obstante, en una sociedad en la que todo el mundo rema hacia la inclusión social de las personas, es un hecho que el conocimiento de lenguaje de signos está limitado a una minoría preocupante. Si salimos al mercado, existen pocas soluciones para este problema, y la mayoría de ellas presentan únicamente cursos online o físicos que no son cómodos y asequibles para la gente de a pie. Es por eso que el objetivo es hacer del aprendizaje de la lengua de signos algo que cualquiera pueda hacer en cualquier sitio y en cualquier momento.
 
+
 # Descripción
+
 El objetivo de este proyecto es crear una aplicación móvil para aprender, escalonadamente, el lenguaje de signos alfabético. En un principio sólo contemplará esta modalidad de lenguaje de signos ya que es la más universal, dado que la mayoría de los países tienen su propia variante vinculada al idioma hablado.
+
 
 ## Funcionalidades:
 
@@ -13,6 +16,7 @@ El objetivo de este proyecto es crear una aplicación móvil para aprender, esca
 * Compartir resultados y logros en redes sociales.
 * Traductor a lenguaje de signos integrado.
 * Realización de cursos oficiales con certificados reconocidos.
+
 
 ## Tecnologías:
 
@@ -32,7 +36,9 @@ Por último, se llevará un mejor control realizando múltiples ramas en la plat
 
 * **RaspBerry Pi**: Se utilizará para almacenar la base de datos del sistema.
 
+
 # Planificación
+
 Se describirá la planificación inicial en dos hitos.
 ## Hito 1:
 En primer lugar, se establece como primer hito la realización de la propuesta del proyecto, así como la presentación de la misma. Para ello se proponen varias tareas:
@@ -77,6 +83,7 @@ Se implementará una aplicación en Android encargada de proponer palabras al us
 * Mostrar palabras obtenidas de la base de datos mediante una API Rest
 * Capturar las imágenes en tiempo real
 * Enviar las imágenes a la red neuronal mediante una API Rest
+
 
 # Análisis básico de riesgos
 

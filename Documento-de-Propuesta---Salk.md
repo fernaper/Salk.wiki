@@ -2,9 +2,10 @@
 
 Existen aplicaciones para aprender diversos idiomas como Duolingo<sup>1</sup> o Babbel<sup>2</sup>. No obstante, en una sociedad en la que todo el mundo rema hacia la inclusión social de las personas, es un hecho que el conocimiento de lenguaje de signos está limitado a una minoría preocupante. Si salimos al mercado, existen pocas soluciones para este problema, y la mayoría de ellas presentan únicamente cursos online o físicos que no son cómodos y asequibles para la gente de a pie. Es por eso que el objetivo es hacer del aprendizaje de la lengua de signos algo que cualquiera pueda hacer en cualquier sitio y en cualquier momento.
 
+# Descripción
 El objetivo de este proyecto es crear una aplicación móvil para aprender, escalonadamente, el lenguaje de signos alfabético. En un principio sólo contemplará esta modalidad de lenguaje de signos ya que es la más universal, dado que la mayoría de los países tienen su propia variante vinculada al idioma hablado.
 
-# Funcionalidades:
+## Funcionalidades:
 
 * Aprendizaje incremental. Basado en niveles que irán desde lo más sencillo, hasta lo más complejo tomando como referencia aspectos como la longitud de la frase, la dificultad de representar cada letra, el tiempo para gesticular, así como las ayudas visuales que pueden estar o no presentes.
 * Identificación y procesamiento de los signos alfabéticos en tiempo real. El usuario obtendrá una respuesta instantánea una vez ha reproducido el signo delante de la cámara. La aplicación proveerá al usuario feedback sobre su desempeño.
@@ -13,7 +14,7 @@ El objetivo de este proyecto es crear una aplicación móvil para aprender, esca
 * Traductor a lenguaje de signos integrado.
 * Realización de cursos oficiales con certificados reconocidos.
 
-# Tecnologías:
+## Tecnologías:
 
 * **Elasticsearch**<sup>3</sup>: Se utilizará Elasticsearch como base de datos dada su rapidez para realizar las búsquedas. Es un tipo de base de datos no SQL orientada a sistemas distribuidos que utiliza índices Lucene como motor de búsqueda (gracias a ello elastic busca más rápido). Su utilización es para asegurar una fácil escalabilidad a la hora de integrar más idiomas u otras mejoras a la aplicación. Por último, si en un futuro se quisiera extender la funcionalidad de la aplicación y tener en cuenta el análisis léxico, elastic proporciona muchas herramientas para dicha tarea.
 

@@ -68,7 +68,18 @@ Se implementará una aplicación en Android encargada de proponer palabras al us
 
 # Análisis básico de riesgos
 
-análisis básico de riesgos...
+Se han detectado posibles riesgos a la hora del desarrollo y seguimiento del proyecto, para cada riesgo se le asigna una estimación de la probabilidad de aparición (así como el impacto del mismo) y posibles soluciones. Los riesgos son diferenciados en tres apartados:
+## Riesgos de planificación:
+* **Algún miembro del grupo abandona el proyecto**. Se prevé que tenga una baja posibilidad de aparición baja, aunque con un impacto muy alto. En caso de que suceda, se requeriría que el resto de integrantes realicen las tareas de dicho miembro. Esto incluye la posibilidad de retrasos en los hitos.
+* **Retrasos o problemas con el desarrollo**. Se estima una probabilidad de aparición media, con un impacto medio/alto. En este caso, se priorizarían aquellas funcionalidades fundamentales para la aplicación, de modo que funcione bien aunque posea menos funcionalidades.
+
+## Riesgos de desarrollo:
+* **Red neuronal no detecte correctamente los signos**. Se intuye una probabilidad de aparición media, con un impacto medio/alto. Para afrontar este riesgo, en primera instancia se reemplazaría o aumentaría el dataset de entrenamiento. Si no fuese suficiente estamos jodidos.
+
+## Riesgo de algo:
+* **Servidor Heroku insuficiente**. Se prevé una alta probabilidad de aparición, con un impacto medio/bajo. Se cree que el servidor cloud Heroku no satisface los requisitos necesarios para trabajar con la red neuronal de reconocimiento de signos, por tanto, en caso afirmativo se utilizará un ordenador propio como servidor para almacenar dicha red neuronal.
+* **RaspBerry Pi insuficiente**. Se estima baja probabilidad de aparición con un impacto medio. En caso de que la RaspBerry no sea capaz de soportar la base de datos en Elasticsearch y sus correspondientes llamadas, se plantean dos opciones, por un lado utilizar el mismo servidor propuesto en el riesgo anterior, y, si el ordenador no soporta ambos servicios, hacer uso de los servicios gratuitos de AWS.
+
 
 # Referencias
 

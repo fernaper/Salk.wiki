@@ -46,18 +46,29 @@ En primer lugar, se establece como primer hito la realización de la propuesta d
 Este segundo hito concluirá con la entrega de un prototipo de la aplicación. Se dividirá en las siguientes tareas:
 
 ### Configuración de un servidor
-Se utilizará Heroku para la configuración del servidor. A partir de aquí se implementarán todas las configuraciones necesarias para utilización del sistema en el servidor.
+Se utilizará Heroku y/o una Raspberry Pi para la configuración del servidor. A partir de aquí se implementarán todas las configuraciones necesarias para utilización del sistema en el servidor. Las subtareas serán:
+* Configuración del servidor e instalación de las dependencias necesarias.
+* Configurar el router para poder establecer conexión
 
 ### Implementación de la base de datos Elasticsearch en un servidor
 Se realizará una instalación de Elasticsearch en el servidor y se implementarán las consultas necesarias para obtener los datos siempre que sea necesario. Las subtareas son las siguientes:
 * Instalación de ElasticSearch en el servidor
 * Configuración de ElasticSearch
-* Creación de las queries que sean necesarias
+* Creación de las consultas que sean necesarias
 
 ### Implementación de una red neuronal para el reconocimiento de signos
-Se implementará y entrenará una red neuronal para reconocer los signos de una imagen sacada por la cámara de un dispositivo móvil. Para ello se realizarán las siguientes subtareas
+Se implementará y entrenará una red neuronal para reconocer los signos de una imagen sacada por la cámara de un dispositivo móvil. Para ello se realizarán las siguientes subtareas:
+* Instalación de librerías necesarias para ejecutar la red neuronal
+* Entrenamiento de la red neuronal
+* Testeo de la red neuronal
+
+Cabe mencionar que tanto en entrenamiento como el testeo son tareas que es posible que se tengan que repetir en varias ocasiones.
 
 ### Creación de las API Rest para comunicar servidores con la aplicación
+Se implementarán 2 API's. Una de ellas se encargará de recibir las llamadas a la base de datos. La otra se encargará de comunicar la aplicación Android con la red neuronal. Además, si es necesario hacer alguna llamada a la API de la base de datos, se realizará mediante esta API. Para ello se realizarán las siguientes subtareas
+* Implementación de la API de la base de datos
+* Implementación de la API
+ 
 
 ### Creación de una aplicación Android para la interacción del usuario con el sistema
 Se implementará una aplicación en Android encargada de proponer palabras al usuario y capturar los signos realizados para comprobar, mediante la red neuronal, si acierta.

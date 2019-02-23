@@ -1,4 +1,13 @@
+# SALK
+
 <br><img src="https://i.ibb.co/HV3N0nf/Salk.png" width="300" alt="Salk"/><br>
+
+# Integrantes
+Grupo 4
+* Antonio Barral Gago
+* Enrique Campos Martínez
+* Juan Mas Aguilar
+* Fernando Pérez Gutiérrez
 
 # Motivación
 

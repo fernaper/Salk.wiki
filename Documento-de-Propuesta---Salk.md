@@ -1,3 +1,5 @@
+<br><img src="https://i.ibb.co/HV3N0nf/Salk.png" width="300" alt="Salk"/><br>
+
 # Motivación
 
 Existen aplicaciones para aprender diversos idiomas como Duolingo<sup>1</sup> o Babbel<sup>2</sup>. No obstante, en una sociedad en la que todo el mundo rema hacia la inclusión social de las personas, es un hecho que el conocimiento de lenguaje de signos está limitado a una minoría preocupante. Si salimos al mercado, existen pocas soluciones para este problema, y la mayoría de ellas presentan únicamente cursos online o físicos que no son cómodos y asequibles para la gente de a pie. Es por eso que el objetivo es hacer del aprendizaje de la lengua de signos algo que cualquiera pueda hacer en cualquier sitio y en cualquier momento.

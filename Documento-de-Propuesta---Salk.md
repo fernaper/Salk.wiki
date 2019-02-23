@@ -7,6 +7,10 @@ Existen aplicaciones para aprender diversos idiomas como Duolingo<sup>1</sup> o 
 
 El objetivo de este proyecto es crear una aplicación móvil para aprender, escalonadamente, el lenguaje de signos alfabético. En un principio sólo contemplará esta modalidad de lenguaje de signos ya que es la más universal, dado que la mayoría de los países tienen su propia variante vinculada al idioma hablado.
 
+La forma en la que se llevará a cabo consiste en un sistema de niveles y dificultades asociadas a los mismos. De esta forma el usuario empezará teniendo que aprender de manera guiada únicamente las letras por separado, para posteriormente pasar a construir palabras y frases más elaboradas.
+
+El usuario utilizará la cámara de su dispositivo móvil para interactuar diréctamente con la aplicación. De este modo, la aplicación es capaz de dar un feedback en tiempo real al usuario de cómo de bien se está comunicando en lenguaje de signos alfabético.
+
 
 ## Funcionalidades:
 
@@ -34,7 +38,7 @@ Además, se tendrá acceso a estas funcionalidades por medio de una API Rest dis
 * **GitHub**<sup>8</sup>: Se utilizará GitHub como sistema de control de versiones, así como los “Projects” del mismo para llevar un control específico de cada tarea. También se hará uso de las “Issues” (asociado al panel de “Projects”).
 Por último, se llevará un mejor control realizando múltiples ramas en la plataforma. Todo esto con el fin de poder programar y diseñar la aplicación de la forma más eficiente, estable y evitando conflictos.
 
-* **RaspBerry Pi**: Se utilizará para almacenar la base de datos del sistema.
+* **RaspBerry Pi**<sup>9</sup>: Se utilizará para almacenar la base de datos del sistema.
 
 
 # Planificación
@@ -58,14 +62,14 @@ Este segundo hito concluirá con la entrega de un prototipo de la aplicación. S
 
 #### Configuración de un servidor
 
-Se utilizará Heroku y/o una Raspberry Pi para la configuración del servidor. A partir de aquí se implementarán todas las configuraciones necesarias para utilización del sistema en el servidor. Las subtareas serán:
+Se utilizará Heroku y/o una Raspberry Pi o computador personal para la configuración del servidor. A partir de aquí se implementarán todas las configuraciones necesarias para la utilización del sistema en el servidor. Las subtareas serán:
 * Configuración del servidor e instalación de las dependencias necesarias.
 * Configurar el router para poder establecer conexión
 
 #### Implementación de la base de datos Elasticsearch en un servidor
 
 Se realizará una instalación de Elasticsearch en el servidor y se implementarán las consultas necesarias para obtener los datos siempre que sea necesario. Las subtareas son las siguientes:
-* Instalación de ElasticSearch en el servidor
+* Instalación de Elasticsearch en el servidor
 * Configuración de Elasticsearch
 * Creación de las consultas que sean necesarias
 
@@ -80,9 +84,9 @@ Cabe mencionar que tanto en entrenamiento como el testeo son tareas que es posib
 
 #### Creación de las API Rest para comunicar servidores con la aplicación
 
-Se implementarán 2 API's. Una de ellas se encargará de recibir las llamadas a la base de datos. La otra se encargará de comunicar la aplicación Android con la red neuronal. Además, si es necesario hacer alguna llamada a la API de la base de datos, se realizará mediante esta API. Para ello se realizarán las siguientes subtareas
-* Implementación de la API de la base de datos
+Se implementarán 2 API's. Una de ellas se encargará de recibir las llamadas a la base de datos. La otra se encargará de comunicar la aplicación Android con la red neuronal. Además, si es necesario hacer alguna llamada a la API de la base de datos, se realizará mediante esta API con el fin de reducir la carga de trabajo del dispositivo móvil. Para ello se realizarán las siguientes subtareas
 * Implementación de la API de la red neuronal
+* Implementación de la API de la base de datos
  
 
 #### Creación de una aplicación Android para la interacción del usuario con el sistema
@@ -101,17 +105,19 @@ Se han detectado posibles riesgos a la hora del desarrollo y seguimiento del pro
 
 ### Riesgos de planificación:
 
-* **Algún miembro del grupo abandona el proyecto**. Se prevé que tenga una baja posibilidad de aparición baja, aunque con un impacto muy alto. En caso de que suceda, se requeriría que el resto de integrantes realicen las tareas de dicho miembro. Esto incluye la posibilidad de retrasos en los hitos.
-* **Retrasos o problemas con el desarrollo**. Se estima una probabilidad de aparición media, con un impacto medio/alto. En este caso, se priorizarían aquellas funcionalidades fundamentales para la aplicación, de modo que funcione bien aunque posea menos funcionalidades.
+* **Algún miembro del grupo abandona el proyecto**. Se prevé que tenga una baja posibilidad de aparición, aunque con un impacto muy alto. En caso de que suceda, se requeriría que el resto de integrantes realicen las tareas de dicho miembro, para que esta acción no sea tan complicada, al menos dos miembros tendrán conocimiento de como se ha realizado cada tarea. Esto incluye la posibilidad de retrasos en los hitos.
+* **Retrasos o problemas con el desarrollo**. Se estima una probabilidad de aparición media, con un impacto medio/alto. En este caso, se priorizarían aquellas características fundamentales para la aplicación, de modo que funcione bien aunque posea menos funcionalidades.
 
 ### Riesgos de desarrollo:
 
-* **Red neuronal no detecte correctamente los signos**. Se intuye una probabilidad de aparición media, con un impacto medio/alto. Para afrontar este riesgo, en primera instancia se reemplazaría o aumentaría el dataset de entrenamiento y se volvería a entrenar.
+* **Red neuronal no detecte correctamente los signos**. Se intuye una probabilidad de aparición media, con un impacto medio/alto. Para afrontar este riesgo, en primera instancia se reemplazaría o aumentaría el dataset de entrenamiento y se volvería a entrenar. Otras soluciones pasan por la investigación de otras librerías que proporcionen funcionalidades parecidas.
+
+* **Incapacidad para enviar vídeos en streaming a la API**. Se estima una probabilidad de aparición media/alta, con un impacto medio/bajo. En este caso se procederá al envío de fotogramas sueltos en lugar del vídeo completo, dando así la sensación de que la comunicación sigue siendo fluida aunque reduciendo de este modo su precisión y a su vez la carga de trabajo y consumo de datos tanto del servidor como de la aplicación móvil.
 
 ### Riesgo de prestaciones:
 
-* **Servidor Heroku insuficiente**. Se prevé una alta probabilidad de aparición, con un impacto medio/bajo. Se cree que el servidor cloud Heroku no satisface los requisitos necesarios para trabajar con la red neuronal de reconocimiento de signos, por tanto, en caso afirmativo se utilizará un ordenador propio como servidor para almacenar dicha red neuronal.
-* **RaspBerry Pi insuficiente**. Se estima baja probabilidad de aparición con un impacto medio. En caso de que la RaspBerry no sea capaz de soportar la base de datos en Elasticsearch y sus correspondientes llamadas, se plantean dos opciones, por un lado utilizar el mismo servidor propuesto en el riesgo anterior, y, si el ordenador no soporta ambos servicios, hacer uso de los servicios gratuitos de AWS<sup>9</sup>.
+* **Servidor Heroku insuficiente**. Se prevé una alta probabilidad de aparición, con un impacto medio/bajo. Se cree que el servidor cloud Heroku no satisface los requisitos necesarios para trabajar con la red neuronal de reconocimiento de signos, por tanto, en caso afirmativo se utilizará un ordenador propio como servidor para almacenar dicha red neuronal y se realizarán todas las configuraciones necesarias para poder acceder a ella públicamente.
+* **RaspBerry Pi insuficiente**. Se estima baja probabilidad de aparición con un impacto medio. En caso de que la RaspBerry Pi no sea capaz de soportar la base de datos en Elasticsearch y sus correspondientes llamadas, se plantean dos opciones, por un lado utilizar el mismo servidor propuesto en el riesgo anterior, y, si el ordenador no soporta ambos servicios, hacer uso de los servicios gratuitos de AWS<sup>10</sup> o un segundo ordenador.
 
 
 # Referencias
@@ -133,4 +139,6 @@ Se han detectado posibles riesgos a la hora del desarrollo y seguimiento del pro
 
 [8] GitHub. (2019). Build software better, together. [online] Available at: https://github.com/ [Accessed 21 Feb. 2019].
 
-[9] Amazon Web Services (2019). AWS | Cloud computing - Servicios de informática en la nube Available at: https://aws.amazon.com/es/ [Accessed 22 Feb. 2019]
+[9] Raspberry Pi Foundation (2019). Raspberry Pi - Teach, Learn, and Make with Rapsberry Pi. [online] Available at: https://www.raspberrypi.org/ [Accessed 23 Feb. 2019].
+
+[10] Amazon Web Services (2019). AWS | Cloud computing - Servicios de informática en la nube Available at: https://aws.amazon.com/es/ [Accessed 22 Feb. 2019]

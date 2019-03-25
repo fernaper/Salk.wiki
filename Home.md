@@ -26,7 +26,15 @@ El entrenamiento y adaptación al proyecto de la red neuronal ha sido realizado 
 
 # Desarrollo
 
-Actualmente en desarrollo.
+## Primer prototipo
+En primer lugar, es necesario descargar e instalar el apk del prototipo, (puede encontrarlo [aquí](https://drive.google.com/open?id=109COja3_laEq40FynYKP3f_ftRx39qHi))
+En este primer prototipo, solo está implementada la llamada a la API que comprueba si el símbolo realizado tomado por la cámara es el que se desea.
+Por lo tanto, una vez en la página principal habría que ir a "Continuar Nivel", una vez ahí darle a "start" e ir mostrando a cámara el símbolo de la letra correspondiente mientras se le da al botón de "Check".
+En un futuro, donde se visualiza la imagen de la cabra irá una imagen con el símbolo a realizar.
+Una vez acertadas todas se podrá continuar con otra palabra. 
+<br><img src="https://i.ibb.co/HV3N0nf/Salk.png" width="300" alt="Salk"/><br>
+<br><img src="https://i.ibb.co/HV3N0nf/Salk.png" width="300" alt="Salk"/><br>
+<br><img src="https://i.ibb.co/HV3N0nf/Salk.png" width="300" alt="Salk"/><br>
 
 # Uso
 

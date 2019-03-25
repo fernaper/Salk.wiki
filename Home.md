@@ -32,9 +32,9 @@ En este primer prototipo, solo está implementada la llamada a la API que compru
 Por lo tanto, una vez en la página principal habría que ir a "Continuar Nivel", una vez ahí darle a "start" e ir mostrando a cámara el símbolo de la letra correspondiente mientras se le da al botón de "Check".
 En un futuro, donde se visualiza la imagen de la cabra irá una imagen con el símbolo a realizar.
 Una vez acertadas todas se podrá continuar con otra palabra. 
-<br><img src="https://i.ibb.co/HV3N0nf/Salk.png" width="300" alt="Salk"/><br>
-<br><img src="https://i.ibb.co/HV3N0nf/Salk.png" width="300" alt="Salk"/><br>
-<br><img src="https://i.ibb.co/HV3N0nf/Salk.png" width="300" alt="Salk"/><br>
+<br><img src="https://ibb.co/P1DxsQx" width="300" alt="Salk"/><br>
+<br><img src="https://ibb.co/grxD6HL" width="300" alt="Salk"/><br>
+<br><img src="https://ibb.co/PMT9QHD" width="300" alt="Salk"/><br>
 
 # Uso
 

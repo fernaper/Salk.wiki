@@ -37,6 +37,12 @@ Una vez acertadas todas se podrá continuar con otra palabra.
 <br><img src="https://i.ibb.co/T1KbL3W/palabra.jpg" width="300" alt="empecemos"/><br>
 <br><img src="https://i.ibb.co/rQVZvTR/empecemos.jpg" width="300" alt="Palabra"/><br>
 
+### Demo del primer prototipo:
+
+[![Prototipo API Salk](https://img.youtube.com/vi/eHqM2beLbJ0/0.jpg)](https://www.youtube.com/watch?v=eHqM2beLbJ0)
+
+[Ver vídeo](https://www.youtube.com/watch?v=eHqM2beLbJ0).
+
 # Uso
 
 Actualmente en desarrollo.

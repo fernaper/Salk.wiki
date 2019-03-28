@@ -15,7 +15,7 @@ El objetivo de este proyecto es crear una aplicación móvil para aprender, esca
 
 # Arquitectura
 
-Actualmente en desarrollo.
+<br><img src="https://i.ibb.co/1ZzkdtF/Salk.png" alt="Arquitectura Salk"/><br>
 
 # [Reconocimiento de señas](https://github.com/fernaper/Salk/wiki/Reconocimiento-de-se%C3%B1as)
 

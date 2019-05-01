@@ -1,4 +1,6 @@
-¡Bienvenidos a la wiki de Salk!
+**¡Bienvenidos a la wiki de Salk!**
+
+<br><img src="https://i.ibb.co/HV3N0nf/Salk.png" width="300" alt="Salk"/><br>
 
 # Introducción
 

@@ -23,4 +23,4 @@ Después de todo lo dicho, supongo que ya no tendrás ninguna duda sobre porque 
 Por todo esto y mucho más, ¿a qué estás esperando?
 **Únete como usuario y desarrollador de Salk.**
 
-Si quieres saber más puedes pasarte a leer el índice de contenidos.
+Si quieres saber más puedes pasarte a leer el [Índice de contenidos](https://github.com/fernaper/Salk/wiki/%C3%8Dndice-de-Contenidos).

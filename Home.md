@@ -26,6 +26,7 @@ Después de todo lo dicho, ya no tendrás ninguna duda sobre porque Salk es inte
 * Salk está estructurada de forma modular. Si para algo de lo que hacemos, existe una solución mejor, lo podemos cambiar.
 
 Por todo esto y mucho más, ¿a qué estás esperando?
+
 **Únete como usuario y desarrollador de Salk.**
 
 Si quieres saber más puedes pasarte a leer el [Índice de contenidos](https://github.com/fernaper/Salk/wiki/%C3%8Dndice-de-Contenidos).

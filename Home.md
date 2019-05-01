@@ -8,7 +8,7 @@ Probablemente te preguntes, ¿qué es Salk? ¿qué ofrece? ¿y por qué es inter
 
 Salk viene de **Signal Talk**. Es una potente herramienta que pretende que cada persona pueda aprender el lenguaje de signos alfabéticos de la misma manera que cualquier otra lengua.
 
-Con Salk puedes aprender escalonadamente ha hablar en lenguaje de signos. Comenzando desde palabras sencillas haciendo uso de ayudas gráficas hasta frases completas sin ningún tipo de ayuda. De esta forma se garantiza un aprendizaje progresivo donde el usuario se divierte aprendiendo.
+Con Salk puedes aprender escalonadamente a hablar en lenguaje de signos. Comenzando desde palabras sencillas haciendo uso de ayudas gráficas hasta frases completas sin ningún tipo de ayuda. De esta forma se garantiza un aprendizaje progresivo donde el usuario se divierte aprendiendo.
 
 Además Salk, incentiva el uso de la aplicación por medio de estadísticas que te muestran cómo de bien lo has ido haciendo en cada nivel de dificultad. De esta forma te asegurarás de no dejarlo hasta completar el aprendizaje.
 

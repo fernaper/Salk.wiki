@@ -4,16 +4,19 @@
 
 # Introducción
 
-Probablemente te preguntes, ¿qué es Salk? ¿qué ofrece? ¿por qué es interesante?
-Salk viene de **Signal Talk** y es una potente herramienta que pretende que cada persona pueda aprender el lenguaje de signos alfabéticos de la misma manera que cualquier otra lengua.
+Probablemente te preguntes, ¿qué es Salk? ¿qué ofrece? ¿y por qué es interesante?
 
-El objetivo de Salk es conseguir una aplicación móvil con la cuál los usuarios puedan progresivamente ir aprendiendo los signos, tratando de resolver inicialmente palabras más sencillas, para posteriormente centrarse en perfeccionar su manera de comunicarse.
+Salk viene de **Signal Talk**. Es una potente herramienta que pretende que cada persona pueda aprender el lenguaje de signos alfabéticos de la misma manera que cualquier otra lengua.
 
-Además la aplicación incentiva el uso y la mejora por medio de estadísticas que muestran al usuario cómo de bien lo ha ido haciendo en cada nivel de dificultad.
+Con Salk puedes aprender escalonadamente ha hablar en lenguaje de signos. Comenzando desde palabras sencillas haciendo uso de ayudas gráficas hasta frases completas sin ningún tipo de ayuda. De esta forma se garantiza un aprendizaje progresivo donde el usuario se divierte aprendiendo.
 
-Por otro lado, y dado que el objetivo de la aplicación es ayudar a comunicarse en lenguaje de signos, esta incluye una funcionalidad para traducir de texto a signos de una manera directa, sencilla y rápida.
+Además Salk, incentiva el uso de la aplicación por medio de estadísticas que te muestran cómo de bien lo has ido haciendo en cada nivel de dificultad. De esta forma te asegurarás de no dejarlo hasta completar el aprendizaje.
 
-Después de todo lo dicho, supongo que ya no tendrás ninguna duda sobre porque Salk es interesante, aún así déjanos decirte algunos motivos más:
+Además, si en algún momento necesitas comunicarte en lenguaje de signos y no recuerdas cómo se decía algo, siempre tendrás nuestro traductor de texto a signos .
+
+***
+
+Después de todo lo dicho, ya no tendrás ninguna duda sobre porque Salk es interesante, pero aún así déjanos darte algunos motivos más:
 
 * Salk es una idea innovadora que lleva el aprendizaje de nuevas lenguas hasta donde nunca antes se había hecho.
 * Salk ayuda a mejorar la sociedad integrando de una manera directa a personas con discapacidad.

@@ -1,52 +1,26 @@
 ¡Bienvenidos a la wiki de Salk!
 
-A continuación se encuentra el índice de los contenidos del proyecto:
+# Introducción
 
-* Documento de Propuesta Salk
-* Arquitectura
-* Reconocimiento de señas
-* Desarrollo
-* Uso
-* Instalación
+Probablemente te preguntes, ¿qué es Salk? ¿qué ofrece? ¿por qué es interesante?
+Salk viene de **Signal Talk** y es una potente herramienta que pretende que cada persona pueda aprender el lenguaje de signos alfabéticos de la misma manera que cualquier otra lengua.
 
-# [Documento de Propuesta Salk](https://github.com/fernaper/Salk/wiki/Documento-de-Propuesta---Salk)
+El objetivo de Salk es conseguir una aplicación móvil con la cuál los usuarios puedan progresivamente ir aprendiendo los signos, tratando de resolver inicialmente palabras más sencillas, para posteriormente centrarse en perfeccionar su manera de comunicarse.
 
-El objetivo de este proyecto es crear una aplicación móvil para aprender, escalonadamente, el lenguaje de signos alfabético. En un principio sólo contemplará esta modalidad de lenguaje de signos ya que es la más universal, dado que la mayoría de los países tienen su propia variante vinculada al idioma hablado.
+Además la aplicación incentiva el uso y la mejora por medio de estadísticas que muestran al usuario cómo de bien lo ha ido haciendo en cada nivel de dificultad.
 
-# Arquitectura
+Por otro lado, y dado que el objetivo de la aplicación es ayudar a comunicarse en lenguaje de signos, esta incluye una funcionalidad para traducir de texto a signos de una manera directa, sencilla y rápida.
 
-<br><img src="https://i.ibb.co/1ZzkdtF/Salk.png" alt="Arquitectura Salk"/><br>
+Después de todo lo dicho, supongo que ya no tendrás ninguna duda sobre porque Salk es interesante, aún así déjanos decirte algunos motivos más:
 
-# [Reconocimiento de señas](https://github.com/fernaper/Salk/wiki/Reconocimiento-de-se%C3%B1as)
+* Salk es una idea innovadora que lleva el aprendizaje de nuevas lenguas hasta donde nunca antes se había hecho.
+* Salk ayuda a mejorar la sociedad integrando de una manera directa a personas con discapacidad.
+* Salk utiliza tecnologías avanzadas de Inteligencia Artificial para reconocer signos.
+* Salk utiliza bases de datos modernas para ofrecerte la mejor experiencia en el menor tiempo de acceso.
+* Salk es completamente escalable, y podría soportar grandes cantidades de usuarios.
+* Salk está estructurada de forma modular. Si para algo de lo que hacemos, existe una solución mejor, lo podemos cambiar.
 
-Módulo de reconocimiento de señas basado en el proyecto de código abierto [SLR Alphabet Recognizer](https://github.com/loicmarie/sign-language-alphabet-recognizer) realizado por [loicmarie](https://github.com/loicmarie).
-Utiliza redes neuronales diseñadas en tensorflow y cuenta con un dataset de entrenamiento de más de 1000 imágenes por símbolo.
+Por todo esto y mucho más, ¿a qué estás esperando?
+**Únete como usuario y desarrollador de Salk.**
 
-El entrenamiento y adaptación al proyecto de la red neuronal ha sido realizado por el equipo Salk.
-
-# Desarrollo
-
-## Primer prototipo
-En primer lugar, es necesario descargar e instalar el apk del prototipo, (puede encontrarlo [aquí](https://drive.google.com/open?id=109COja3_laEq40FynYKP3f_ftRx39qHi))
-En este primer prototipo, solo está implementada la llamada a la API que comprueba si el símbolo realizado tomado por la cámara es el que se desea.
-Por lo tanto, una vez en la página principal habría que ir a "Continuar Nivel", una vez ahí darle a "start" e ir mostrando a cámara el símbolo de la letra correspondiente mientras se le da al botón de "Check".
-En un futuro, donde se visualiza la imagen de la cabra irá una imagen con el símbolo a realizar.
-Una vez acertadas todas se podrá continuar con otra palabra. 
-
-<br><img src="https://i.ibb.co/frDMVvM/inicio.jpg" width="300" alt="inicio"/><br>
-<br><img src="https://i.ibb.co/T1KbL3W/palabra.jpg" width="300" alt="empecemos"/><br>
-<br><img src="https://i.ibb.co/rQVZvTR/empecemos.jpg" width="300" alt="Palabra"/><br>
-
-### Demo del primer prototipo:
-
-[![Prototipo API Salk](https://img.youtube.com/vi/eHqM2beLbJ0/0.jpg)](https://www.youtube.com/watch?v=eHqM2beLbJ0)
-
-[Ver vídeo](https://www.youtube.com/watch?v=eHqM2beLbJ0).
-
-# Uso
-
-Actualmente en desarrollo.
-
-# Instalación
-
-Actualmente en desarrollo.
+Si quieres saber más puedes pasarte a leer el índice de contenidos.

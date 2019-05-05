@@ -11,7 +11,7 @@
 
 El objetivo de este proyecto es crear una aplicación móvil para aprender, escalonadamente, el lenguaje de signos alfabético. En un principio sólo contemplará esta modalidad de lenguaje de signos ya que es la más universal, dado que la mayoría de los países tienen su propia variante vinculada al idioma hablado.
 
-# Arquitectura
+# [Arquitectura](https://github.com/fernaper/Salk/wiki/Android-App)
 
 <br><img src="https://i.ibb.co/1ZzkdtF/Salk.png" alt="Arquitectura Salk"/><br>
 

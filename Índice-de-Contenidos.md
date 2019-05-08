@@ -15,7 +15,8 @@ El objetivo de este proyecto es crear una aplicación móvil para aprender, esca
 
 <br><img src="https://i.ibb.co/1ZzkdtF/Salk.png" alt="Arquitectura Salk"/><br>
 
-# Instalación
+# Instalación del sistema
+En esta sección se realiza un recorrido sobre los procesos de instalación de los diversos módulos del sistema.
 
 ## [Reconocimiento de señas](https://github.com/fernaper/Salk/wiki/Reconocimiento-de-se%C3%B1as)
 
@@ -24,7 +25,9 @@ Utiliza redes neuronales diseñadas en tensorflow y cuenta con un dataset de ent
 
 El entrenamiento y adaptación al proyecto de la red neuronal ha sido realizado por el equipo Salk.
 
-## Hola
+## [Instalación Elasticsearch](https://github.com/fernaper/Salk/wiki/Instalación-Elasticsearch)
+
+Módulo de base de datos en el que se utiliza [Elasticsearch](https://www.elastic.co) como base de datos NoSQL debido a su velocidad en consultas de búsqueda y capacidad de procesamiento en análisis de lenguajes.
 
 # Desarrollo
 

@@ -15,12 +15,16 @@ El objetivo de este proyecto es crear una aplicación móvil para aprender, esca
 
 <br><img src="https://i.ibb.co/1ZzkdtF/Salk.png" alt="Arquitectura Salk"/><br>
 
-# [Reconocimiento de señas](https://github.com/fernaper/Salk/wiki/Reconocimiento-de-se%C3%B1as)
+# Instalación
+
+## [Reconocimiento de señas](https://github.com/fernaper/Salk/wiki/Reconocimiento-de-se%C3%B1as)
 
 Módulo de reconocimiento de señas basado en el proyecto de código abierto [SLR Alphabet Recognizer](https://github.com/loicmarie/sign-language-alphabet-recognizer) realizado por [loicmarie](https://github.com/loicmarie).
 Utiliza redes neuronales diseñadas en tensorflow y cuenta con un dataset de entrenamiento de más de 5400 imágenes por símbolo.
 
 El entrenamiento y adaptación al proyecto de la red neuronal ha sido realizado por el equipo Salk.
+
+## Hola
 
 # Desarrollo
 
@@ -42,9 +46,5 @@ Una vez acertadas todas se podrá continuar con otra palabra.
 [Ver vídeo](https://www.youtube.com/watch?v=eHqM2beLbJ0).
 
 # Uso
-
-Actualmente en desarrollo.
-
-# Instalación
 
 Actualmente en desarrollo.

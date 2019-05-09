@@ -11,9 +11,15 @@ Hay varias maneras de instalar elasticsearch. La que se llevo a cabo fue mediant
 
 `curl -XGET "http://localhost:9200"`
  
-y la salida debería ser como en la siguiente imagen
+y la salida debería ser como en la siguiente imagen:
 
 
+En caso de que salga un mensaje de error, ejecutar `sudo service elasticsearch status` para comprobar si esta todo correcto. Proporcionará una salida con un punto que depende del estado tendrá un color u otro. Las posibilidades son las siguientes:
+* Rojo: Ha habido un error
+* Verde: Elasticsearch está funcionando
+* Gris: Es necesario iniciar el servicio. Ejecuta 'sudo service elasticsearch start'
+
+Si el color es rojo y se está utilizando una Raspberry, el error puede darse debido a que la memoria RAM aplicada por defecto a elasticsearch es superior a la que contiene la Raspberry. Para asignarle menos es necesario configurar el archivo 
 
 ## Settings y Mapping
 

@@ -146,7 +146,11 @@ Además, a nivel de recursos, cada índice tiene unos _settings_. En estos se pu
 Para modificarl los _settings_, seguir los pasos del siguiente [tutorial](https://www.elastic.co/guide/en/elasticsearch/reference/current/indices-update-settings.html)
 
 ## Lista de palabras
-Las listas de palabras 
+Las listas de palabras que se utilizan actualmente en la aplicación son las que se encuentran en el directorio 'words/', dentro del directorio del proyecto, previamente mostrado, excepto las palabras holandesas. La carpeta contiene los siguientes ficheros:
+
+![image](https://user-images.githubusercontent.com/22151181/57481767-3111da00-72a3-11e9-8db5-bb41e03fdad8.png)
+
+La carpeta también contiene un script (cleaning_words.py) con varias funciones que son útiles para poder añadir nuevas listas de palabras a elasticsearch. Para importar las palabras en elasticsearch, se recomienda seguir el siguiente tutorial básico sobre elasticsearch en python, que contiene información sobre como realizar inserciones a elasticsearch de manera sencilla.
 
 ## Instalación de la API para acceder a elasticsearch 
 

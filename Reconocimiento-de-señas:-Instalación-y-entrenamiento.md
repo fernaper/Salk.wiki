@@ -20,20 +20,3 @@ En la carpeta `dataset` introduce tu dataset organizando cada categoría en una 
 Puedes descargar el dataset inicial [Aquí](https://github.com/loicmarie/sign-language-alphabet-recognizer/tree/master/dataset).
 
 Este no es el dataset completo que hemos utilizado para entrenar la red neuronal. Por las leyes de protección de datos, estos imágenes no pueden ser subidas a internet.
-
-- **Entrenar el modelo** (este paso dura alrededor de unas 3 horas con el dataset por defecto) **o descargar el modelo preentrenado**:
-
-```
-# Desde la carpeta raíz del proyecto
-cd api-neural-network
-cd utils
-
-python3 train.py \
-  --bottleneck_dir=logs/bottlenecks \
-  --how_many_training_steps=2000 \
-  --model_dir=inception \
-  --summaries_dir=logs/training_summaries/basic \
-  --output_graph=logs/trained_graph.pb \
-  --output_labels=logs/trained_labels.txt \
-  --image_dir=./dataset
-```

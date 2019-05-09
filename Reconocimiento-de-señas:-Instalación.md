@@ -1,4 +1,4 @@
-# Instalación y entrenamiento
+# Instalación
 
 El módulo de reconocimiento de señas parte del proyecto [SLR Alphabet Recognizer](https://github.com/loicmarie/sign-language-alphabet-recognizer) desarrollado por [loicmarie](https://github.com/loicmarie).
 

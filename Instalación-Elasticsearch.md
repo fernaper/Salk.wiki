@@ -13,16 +13,55 @@ Hay varias maneras de instalar elasticsearch. La que se llevo a cabo fue mediant
  
 y la salida debería ser como en la siguiente imagen:
 
-![image](/home/antonio/Pictures/elastic_init.jpg)
+FOTO CURL
 
 En caso de que salga un mensaje de error, ejecutar `sudo service elasticsearch status` para comprobar si esta todo correcto. Proporcionará una salida con un punto que depende del estado tendrá un color u otro. Las posibilidades son las siguientes:
 * Rojo: Ha habido un error
 * Verde: Elasticsearch está funcionando
 * Gris: Es necesario iniciar el servicio. Ejecuta 'sudo service elasticsearch start'
 
-Si el color es rojo y se está utilizando una Raspberry, el error puede darse debido a que la memoria RAM aplicada por defecto a elasticsearch es superior a la que contiene la Raspberry. Para asignarle menos es necesario configurar el archivo 
+Si el color es rojo y se está utilizando una Raspberry, el error puede darse debido a que la memoria RAM aplicada por defecto a elasticsearch es superior a la que contiene la Raspberry. Para asignarle menos es necesario configurar el archivo '/etc/elasticsearch/jvm.options' y cambiar/añadir los siguientes valores:
+
+FOTO VALORES 
 
 ## Settings y Mapping
+Una vez elasticsearch esté perfectamente instalado, es necesario definir los índices (que son el equivalente a una base de datos relacional) para los datos que necesitamos almacenar. En este caso necesitaremos 2 indices: _users_ y _words_ para almaccenar los usuarios registrados y las palabras a las que se podrá acceder desde la aplicación. Esta información, que es la que forma la arquitectura de esta base de datos, se almacena en lo que se conoce como _mapping_. Este debe tener la siguiente estructura:
+
+```
+{
+  "words" : {
+    "mappings" : {
+      "_doc" : {
+        "properties" : {
+          "difficulty" : {
+            "type" : "long"
+          },
+          "lang" : {
+            "type" : "text",
+            "fields" : {
+              "keyword" : {
+                "type" : "keyword",
+                "ignore_above" : 256
+              }
+            }
+          },
+          "word" : {
+            "type" : "text",
+            "fields" : {
+              "keyword" : {
+                "type" : "keyword",
+                "ignore_above" : 256
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+```
+
+## Lista de palabras
 
 ## Instalación de la API para acceder a elasticsearch 
 

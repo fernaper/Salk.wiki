@@ -1,4 +1,4 @@
-# Ejecutar API Reconocimiento de señas
+# Ejecutar API
 
 Las pruebas se han realizado en el sistema operativo `Windows` si bien, en teoría debe ser completamente compatible con `Linux`.
 

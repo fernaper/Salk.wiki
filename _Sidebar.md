@@ -5,4 +5,5 @@
 * [🛠 **Instalación Elasticsearch**](https://github.com/fernaper/Salk/wiki/Instalaci%C3%B3n-Elasticsearch)
 * 👍 **Reconocimiento de señas**
      * [🔧 **Instalación y entrenamiento**](https://github.com/fernaper/Salk/wiki/Reconocimiento-de-se%C3%B1as:-Instalaci%C3%B3n-y-entrenamiento)
+     * [⚙️ **Generar dataset**]()
      * [👌 **Ejecutar API**](https://github.com/fernaper/Salk/wiki/Reconocimiento-de-se%C3%B1as:-Ejecutar-API)

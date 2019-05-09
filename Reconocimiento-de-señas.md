@@ -14,9 +14,20 @@ opencv-python==3.2.0.8
 ```
 - **Crea las carpetas siguiendo esta estructura:**
 
+![image](https://user-images.githubusercontent.com/18369529/57466667-63aadb00-7281-11e9-961d-08469864dd82.png)
+
+En la carpeta `dataset` introduce tu dataset organizando cada categoría en una carpeta.
+Puedes descargar el dataset inicial [Aquí](https://github.com/loicmarie/sign-language-alphabet-recognizer/tree/master/dataset).
+
+Este no es el dataset completo que hemos utilizado para entrenar la red neuronal. Por las leyes de protección de datos, estos imágenes no pueden ser subidas a internet.
+
 - **Entrenar el modelo** (este paso dura alrededor de unas 3 horas con el dataset por defecto) **o descargar el modelo preentrenado**:
 
 ```
+# Desde la carpeta raíz del proyecto
+cd api-neural-network
+cd utils
+
 python3 train.py \
   --bottleneck_dir=logs/bottlenecks \
   --how_many_training_steps=2000 \
@@ -43,6 +54,8 @@ nano config.py
 3. **Edita el contenido mostrado a continuación:**
 ```
 QUEUE_PASS=b'<tu contraseña>'
+TRAINED_LABELS = '<path_fichero_categorias>'
+TRAINED_GRAPH = '<path_modelo_entrenado>'
 ```
 4. **Ejecuta:**
 ```
@@ -61,7 +74,7 @@ python views/base.py
 ```
 6. **Para testear la API:**
     * Conéctate al navegador y ve al link: http://localhost:5500
-    * Abre el programa **Postman** o similares enviando un mensaje `POST` a la dirección http://localhost:5500/check_frame con la _key_ `frame` y _value_ una imagen
+    * Abre el programa **Postman** o similares enviando un mensaje `POST` a la dirección http://localhost:5500/check_frame con _key_ `frame` y _value_ una imagen.
 
 ## Ejemplo de funcionamiento:
 

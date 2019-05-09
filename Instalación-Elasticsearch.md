@@ -146,6 +146,7 @@ Además, a nivel de recursos, cada índice tiene unos _settings_. En estos se pu
 Para modificarl los _settings_, seguir los pasos del siguiente [tutorial](https://www.elastic.co/guide/en/elasticsearch/reference/current/indices-update-settings.html)
 
 ## Lista de palabras
+Las listas de palabras 
 
 ## Instalación de la API para acceder a elasticsearch 
 

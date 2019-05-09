@@ -12,6 +12,8 @@ matplotlib==2.0.2
 numpy==1.13.0
 opencv-python==3.2.0.8
 ```
+- **Crea las carpetas siguiendo esta estructura:**
+
 - **Entrenar el modelo** (este paso dura alrededor de unas 3 horas con el dataset por defecto) **o descargar el modelo preentrenado**:
 
 ```

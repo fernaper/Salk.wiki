@@ -13,7 +13,7 @@ Hay varias maneras de instalar elasticsearch. La que se llevo a cabo fue mediant
  
 y la salida debería ser como en la siguiente imagen:
 
-![](/home/antonio/Desktop/elastic_init.jpg)
+![image](/home/antonio/Pictures/elastic_init.jpg)
 
 En caso de que salga un mensaje de error, ejecutar `sudo service elasticsearch status` para comprobar si esta todo correcto. Proporcionará una salida con un punto que depende del estado tendrá un color u otro. Las posibilidades son las siguientes:
 * Rojo: Ha habido un error

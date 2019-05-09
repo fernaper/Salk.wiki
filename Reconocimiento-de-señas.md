@@ -12,7 +12,7 @@ matplotlib==2.0.2
 numpy==1.13.0
 opencv-python==3.2.0.8
 ```
-- **Crea las carpetas siguiendo esta estructura:**
+- **Crea las carpetas que falten siguiendo esta estructura:**
 
 ![image](https://user-images.githubusercontent.com/18369529/57466667-63aadb00-7281-11e9-961d-08469864dd82.png)
 

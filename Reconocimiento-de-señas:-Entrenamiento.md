@@ -1,3 +1,4 @@
+# Entrenamiento
 
 - **Entrenar el modelo** (este paso dura alrededor de unas 3 horas con el dataset por defecto) **o descargar el modelo preentrenado**:
 
@@ -15,3 +16,9 @@ python3 train.py \
   --output_labels=logs/trained_labels.txt \
   --image_dir=./dataset
 ```
+
+
+***
+
+
+# Generación de dataset

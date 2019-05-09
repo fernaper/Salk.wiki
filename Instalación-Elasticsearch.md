@@ -8,6 +8,7 @@ Raspbian Lite es una versión mucho más ligera (y sin interfaz) de Raspbian. Se
 
 ## Instalación de elasticsearch
 Hay varias maneras de instalar elasticsearch. La que se llevo a cabo fue mediante un [paquete Debian](https://www.elastic.co/guide/en/elasticsearch/reference/current/deb.html). Una vez seguidos los pasos del tutorial de instalacion, para comprobar si se ha instalado correctamente, se ejecuta en la terminal el siguiente comando:
+
 `curl -XGET "http://localhost:9200"`
  
 y la salida debería ser como en la siguiente imagen

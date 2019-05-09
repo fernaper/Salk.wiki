@@ -34,7 +34,8 @@ Automáticamente se le mostrará la lista de cuentas de Google que el usuario ti
 
 En este punto el usuario verá su propio perfil con un gráfico que muestra sus estadísticas y sus datos fijados en la cabecera del menú lateral.
 
-![image](https://user-images.githubusercontent.com/22660019/57467953-d5842400-7283-11e9-8576-a683a29fb078.png)
+
+<br><img src="https://user-images.githubusercontent.com/22660019/57467953-d5842400-7283-11e9-8576-a683a29fb078.png" width="300" alt="main_page"/><br>
 ![image](https://user-images.githubusercontent.com/22660019/57467989-e59c0380-7283-11e9-8243-84a6019c0afa.png)
 
 ## Settings

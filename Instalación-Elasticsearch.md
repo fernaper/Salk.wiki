@@ -34,9 +34,18 @@ Una vez elasticsearch esté perfectamente instalado, es necesario definir los í
       "_doc" : {
         "properties" : {
           "difficulty" : {
-            "type" : "long"
+            "type" : "text"
           },
           "lang" : {
+            "type" : "text",
+            "fields" : {
+              "keyword" : {
+                "type" : "keyword",
+                "ignore_above" : 256
+              }
+            }
+          },
+          "successful_users" : {
             "type" : "text",
             "fields" : {
               "keyword" : {
@@ -57,9 +66,84 @@ Una vez elasticsearch esté perfectamente instalado, es necesario definir los í
         }
       }
     }
+  },
+  "users" : {
+    "mappings" : {
+      "_doc" : {
+        "properties" : {
+          "difficulty" : {
+            "type" : "long"
+          },
+          "easy_level_words" : {
+            "type" : "long"
+          },
+          "hard_level_words" : {
+            "type" : "long"
+          },
+          "language" : {
+            "type" : "text",
+            "fields" : {
+              "keyword" : {
+                "type" : "keyword",
+                "ignore_above" : 256
+              }
+            }
+          },
+          "medium_level_words" : {
+            "type" : "long"
+          },
+          "name" : {
+            "type" : "text",
+            "fields" : {
+              "keyword" : {
+                "type" : "keyword",
+                "ignore_above" : 256
+              }
+            }
+          }
+        }
+      }
+    }
   }
 }
 ```
+Para crear índices con el _mapping_ deseado, seguir el siguiente [tutorial](https://www.elastic.co/guide/en/elasticsearch/reference/current/indices-put-mapping.html) 
+
+Además, a nivel de recursos, cada índice tiene unos _settings_. En estos se pueden añadir diferentes analizadores semánticos que pueden ser útiles. Los _settings_ de la base de datos está por defecto. Tiene la siguiente estructura:
+
+```
+{
+  "words" : {
+    "settings" : {
+      "index" : {
+        "creation_date" : "1552755154130",
+        "number_of_shards" : "5",
+        "number_of_replicas" : "1",
+        "uuid" : "dn8CqbfAT1agwFKTivO90Q",
+        "version" : {
+          "created" : "6060299"
+        },
+        "provided_name" : "words"
+      }
+    }
+  },
+  "users" : {
+    "settings" : {
+      "index" : {
+        "creation_date" : "1554409805547",
+        "number_of_shards" : "5",
+        "number_of_replicas" : "1",
+        "uuid" : "pX7b0LTHQC6UgJrsKUYSng",
+        "version" : {
+          "created" : "6060299"
+        },
+        "provided_name" : "users"
+      }
+    }
+  }
+}
+```
+Para modificarl los _settings_, seguir los pasos del siguiente [tutorial](https://www.elastic.co/guide/en/elasticsearch/reference/current/indices-update-settings.html)
 
 ## Lista de palabras
 

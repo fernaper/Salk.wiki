@@ -3,7 +3,7 @@
 * [📝 **Documento de propuesta**](https://github.com/fernaper/Salk/wiki/Documento-de-Propuesta---Salk)
 * [📴 **Android App**](https://github.com/fernaper/Salk/wiki/Android-App)
 * 🛠 **Instalación Elasticsearch**
-     * [💻 **Instalación y configuración del sistema operativo y componentes**](https://github.com/fernaper/Salk/wiki/Instalación-y-configuración-del-sistema-operativo-y-componentes)
+     * [💻 **Instalación y configuración del OS**](https://github.com/fernaper/Salk/wiki/Instalación-y-configuración-del-sistema-operativo-y-componentes)
      * [🔍 **Configuración de elasticsearch**](https://github.com/fernaper/Salk/wiki/Configuración-de-elasticsearch)
      * [📞 **Configuración de la API**](https://github.com/fernaper/Salk/wiki/Configuración-de-la-API)
 * 👍 **Reconocimiento de señas**

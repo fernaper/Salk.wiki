@@ -23,4 +23,6 @@ Si el color es rojo y se está utilizando una Raspberry, el error puede darse de
 
 ![image](https://user-images.githubusercontent.com/22151181/57478786-23a52180-729c-11e9-8d8d-966cf5af07fb.png)
 
-Por último, las llamadas que se realizan en este proyecto a elasticsearch, se realizan desde una [librería](https://elasticsearch-py.readthedocs.io/en/master/) de python, que será necesario tener instalada. Para ello se ejecuta: `pip3 install elasticsearch`
+Por último, las llamadas que se realizan en este proyecto a elasticsearch, se realizan desde una [librería](https://elasticsearch-py.readthedocs.io/en/master/) de python, que será necesario tener instalada.
+
+Para ello se ejecuta: `pip3 install elasticsearch`

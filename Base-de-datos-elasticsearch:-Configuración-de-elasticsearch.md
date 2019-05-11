@@ -120,7 +120,9 @@ Además, a nivel de recursos, cada índice tiene unos _settings_. En estos se pu
   }
 }
 ```
-Para modificarl los _settings_, seguir los pasos del siguiente [tutorial](https://www.elastic.co/guide/en/elasticsearch/reference/current/indices-update-settings.html)
+Para modificar los _settings_, seguir los pasos del siguiente [tutorial](https://www.elastic.co/guide/en/elasticsearch/reference/current/indices-update-settings.html)
+
+Por último, todas las consultas a elasticsearch se realizan mediante las diferentes funciones escritas en _model.py_
 
 ## Lista de palabras
 Las listas de palabras que se utilizan actualmente en la aplicación son las que se encuentran en el directorio `words/`, dentro del directorio del proyecto, previamente mostrado, excepto las palabras holandesas. La carpeta contiene los siguientes ficheros:

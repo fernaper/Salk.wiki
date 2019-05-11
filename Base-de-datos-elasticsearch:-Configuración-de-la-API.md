@@ -1,3 +1,5 @@
+# Configuración de la API
+En esta sección se explica cómo convertir el sistema creado en la Raspberry Pi 3 en una API que conecte con la App de Android, además de explicar el funcionamiento de manera específica, de las posibles llamadas que se pueden realizar.
 ## Instalación de la API para acceder a elasticsearch 
 
 En este apartado se mostrara el directorio con el código que ejecuta la API y la base de datos elasticsearch, además de cómo dar acceso externo a la misma y como lanzar la API. La estructura del directorio es el siguiente:

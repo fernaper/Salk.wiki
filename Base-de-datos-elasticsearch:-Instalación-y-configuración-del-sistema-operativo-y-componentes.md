@@ -1,4 +1,6 @@
 # Instalación y configuración del sistema operativo y componentes
+En esta sección se abordan los diferentes requisitos que tiene que tener el sistema operativo y como instalar todos ellos en una Raspberry Pi 3
+
 ## Instalación del sistema operativo
 La instalación de elasticsearch se ha realizado en una Raspberry Pi 3 con [Raspbian Lite](https://www.raspberrypi.org/downloads/raspbian/) como sistema operativo.
 Raspbian Lite es una versión mucho más ligera (y sin interfaz) de Raspbian. Se decidió usar este sistema operativo para que la mayor parte de los recursos de la Raspberry se centrasen en elasticsearch.

@@ -2,9 +2,8 @@
 
 El módulo de reconocimiento de señas parte del proyecto [SLR Alphabet Recognizer](https://github.com/loicmarie/sign-language-alphabet-recognizer) desarrollado por [loicmarie](https://github.com/loicmarie).
 
-Para instalar este módulo:
+Para instalar este módulo, una vez se haya clonado el repositorio:
 
-- **Descargar**: `git clone https://github.com/fernaper/Salk`
 - **Instalar pre-requisitos**: 
 ```
 tensorflow==1.2.1

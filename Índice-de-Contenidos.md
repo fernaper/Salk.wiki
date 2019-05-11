@@ -24,16 +24,16 @@ Para clonar el proyecto es necesario ejecutar: `git clone https://github.com/fer
 
 En los siguientes apartados se explicará que hacer en cada componente.
 
-## [Reconocimiento de señas](https://github.com/fernaper/Salk/wiki/Reconocimiento-de-se%C3%B1as)
+## [Reconocimiento de señas](https://github.com/fernaper/Salk/wiki/Reconocimiento-de-señas:-Instalación)
 
 Módulo de reconocimiento de señas basado en el proyecto de código abierto [SLR Alphabet Recognizer](https://github.com/loicmarie/sign-language-alphabet-recognizer) realizado por [loicmarie](https://github.com/loicmarie).
 Utiliza redes neuronales diseñadas en tensorflow y cuenta con un dataset de entrenamiento de más de 5400 imágenes por símbolo.
 
 El entrenamiento y adaptación al proyecto de la red neuronal ha sido realizado por el equipo Salk.
 
-## [Instalación Elasticsearch](https://github.com/fernaper/Salk/wiki/Instalación-Elasticsearch)
+## [Base de datos elasticsearch](https://github.com/fernaper/Salk/wiki/Instalación-y-configuración-del-sistema-operativo-y-componentes)
 
-Módulo de base de datos en el que se utiliza [Elasticsearch](https://www.elastic.co) como base de datos NoSQL debido a su velocidad en consultas de búsqueda y capacidad de procesamiento en análisis de lenguajes.
+Módulo de base de datos en el que se utiliza [elasticsearch](https://www.elastic.co) como base de datos NoSQL debido a su velocidad en consultas de búsqueda y capacidad de procesamiento en análisis de lenguajes.
 
 # Desarrollo
 

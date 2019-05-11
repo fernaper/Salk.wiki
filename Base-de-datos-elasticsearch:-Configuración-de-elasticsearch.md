@@ -1,3 +1,6 @@
+# Configuración de elasticsearch
+En esta sección se aborda cómo configurar elasticsearch, con su correspondiente arquitectura y sus índices.
+
 ## Settings y Mapping
 Una vez elasticsearch esté perfectamente instalado, es necesario definir los índices (que son el equivalente a una base de datos relacional) para los datos que necesitamos almacenar. En este caso necesitaremos 2 indices: _users_ y _words_ para almaccenar los usuarios registrados y las palabras a las que se podrá acceder desde la aplicación. Esta información, que es la que forma la arquitectura de esta base de datos, se almacena en lo que se conoce como _mapping_. Este debe tener la siguiente estructura:
 

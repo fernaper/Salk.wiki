@@ -2,8 +2,7 @@
 
 * Documento de Propuesta Salk
 * Arquitectura
-* Reconocimiento de señas
-* Base de datos elasticsearch
+* Instalación del sistema
 * Desarrollo
 * Uso
 * Instalación

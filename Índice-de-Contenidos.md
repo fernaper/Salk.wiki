@@ -3,6 +3,7 @@
 * Documento de Propuesta Salk
 * Arquitectura
 * Reconocimiento de señas
+* Base de datos elasticsearch
 * Desarrollo
 * Uso
 * Instalación
@@ -17,6 +18,12 @@ El objetivo de este proyecto es crear una aplicación móvil para aprender, esca
 
 # Instalación del sistema
 En esta sección se realiza un recorrido sobre los procesos de instalación de los diversos módulos del sistema.
+
+El primer paso sera clonar este repositorio en cada componente del sistema (App, API reconocimiento de señas y API base de datos elasticsearch) y usar sus correspondientes archvios.
+
+Para clonar el proyecto es necesario ejecutar: `git clone https://github.com/fernaper/Salk`
+
+En los siguientes apartados se explicará que hacer en cada componente.
 
 ## [Reconocimiento de señas](https://github.com/fernaper/Salk/wiki/Reconocimiento-de-se%C3%B1as)
 

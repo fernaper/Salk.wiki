@@ -34,14 +34,24 @@ Automáticamente se le mostrará la lista de cuentas de Google que el usuario ti
 
 En este punto el usuario verá su propio perfil con un gráfico que muestra sus estadísticas y sus datos fijados en la cabecera del menú lateral.
 
-main_content             |  main_drawer
-:-------------------------:|:-------------------------:
-<br><img src="https://user-images.githubusercontent.com/22660019/57467953-d5842400-7283-11e9-8576-a683a29fb078.png" width="300" alt="main_page"/><br>  |  <br><img src="https://user-images.githubusercontent.com/22660019/57467989-e59c0380-7283-11e9-8243-84a6019c0afa.png" width="300" alt="main_page_2"/><br>
+## Actividad
+La pantalla de actividades (Camera2Activity) es donde el usuario realizará sus ejercicios y actividades. En dicha pantalla, al comenzar la actividad, se le mostrará al usuario una palabra o una frase (en función de la dificultad seleccionada) y los pictogramas de ayuda. Las dificultades se corresponden con lo siguiente:
 
+* Fácil --> Palabras cortas y con ayuda gráfica
+* Medio --> Palabras largas y con ayuda gráfica
+* Difícil --> Frases sin ayuda gráfica
 
+El usuario deberá formar el signo correspondiente delante de la cámara y presionar el boton de check. Dicho botón se bloqueará y tomará una foto del usuario. Dicha foto será envíada a una API que contiene la red neuronal de predicción de simbolos con un método POST "/check_image". Si el símbolo corresponde con lo que ha mostrado el usuario, se le notifica que ha acertado y se pasa a la siguiente letra de la palabra.
+
+Nota: Para ejecutar esta actividad se le solicitan al usuario permisos de almacenamiento en disco (se toma una foto temporal) y de uso de cámara.
 
 ## Settings
 Al hacer click en los tres puntos ubicados arriba a la derecha de la pantalla principal, se accede a la pantalla de settings. De momento solo existe la pestaña de general, donde podemos seleccionar el lenguaje y la dificultad. Ambas realizan una llamada a la BBDD para actualizar los datos (métodos PUT , "/set_language" "/set_level") y que este disponible en posteriores ejecuciones.
 
 ## Traductor
 Desde el menú lateral, podemos acceder al traductor desde el que podemos traducir las palabras que el usuario introduzca. Actualmente, solo permite una palabra (ignora todas las demás si las hubiera). Recorre la palabra creando table rows en los que alojamos los pictogramas de cada letra. Las imágenes se obtienen de un directorio llamado drawables que a su vez contiene una fotografía nominada *<nombre_letra>.png* alojado en resources. Cada cinco pictogramas, crea un nuevo table row y lo añade a la vista. Ignora palabras con caracteres especiales (tildes, ñ, etc).
+
+| | | |
+|:-------------------------:|:-------------------------:|:-------------------------:|
+|<br><img src="https://user-images.githubusercontent.com/22660019/57467953-d5842400-7283-11e9-8576-a683a29fb078.png" width="300" alt="main_page"/><br>  Main Page |  <br><img src="https://user-images.githubusercontent.com/22660019/57467989-e59c0380-7283-11e9-8243-84a6019c0afa.png" width="300" alt="main_page_2"/><br> Main Drawer|<br><img src="https://user-images.githubusercontent.com/22660019/57584183-c1853000-74d8-11e9-842e-194289aaba82.png" width="300" alt="main_page"/><br> Activities|
+|<br><img src="https://user-images.githubusercontent.com/22660019/57584034-25a6f480-74d7-11e9-922a-9db52b5c2ebf.png" width="300" alt="main_page"/><br> Settings  |  <br><img src="https://user-images.githubusercontent.com/22660019/57584047-4a02d100-74d7-11e9-8996-5aa9340eddd6.png" width="300" alt="main_page"/><br> Translator|

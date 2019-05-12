@@ -4,8 +4,6 @@
 * Arquitectura
 * Instalación del sistema
 * Desarrollo
-* Uso
-* Instalación
 
 # [Documento de Propuesta Salk](https://github.com/fernaper/Salk/wiki/Documento-de-Propuesta---Salk)
 

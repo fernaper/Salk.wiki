@@ -54,6 +54,22 @@ Una vez acertadas todas se podrá continuar con otra palabra.
 
 [Ver vídeo](https://www.youtube.com/watch?v=eHqM2beLbJ0).
 
+
+## Aplicación final
+
+Al igual que en el prototipo, es necesario descragar e instalar el apk (aquí). A esta versión se le ha añadido varias funcionalidades extra:
+* Una ventana de login con google para acceder con tu cuenta de usuario a la aplicación. 
+* Un gráfico que muestra las estadísticas del jugador.
+* Traductor de letras a signos. 
+* Ventana de settings en la que se puede cambiar el idioma y la dificultad.
+* Ahora se muestra el pictograma de la letra que se debe decir en la ventana de aprendizaje, excepto en el nivel más difícil.
+
+Pero no solo ha cambiado la aplicación de Android, también se han realizado algunos ajustes en otras capas para facilitar su uso, como por ejemplo un mejor entrenamiento en la red neuronal y nuevas llamadas a la base de datos de Elasticsearch para obtener palabras aleatorias de la dificultad e idioma deseado y para guardar las palabras acertadas por el usuario.
+### Demo de la aplicación final
+
+[![Aplicación Final Salk](https://img.youtube.com/vi/cKEHPaF7qVk/0.jpg)](https://www.youtube.com/watch?v=cKEHPaF7qVk&feature=youtu.be)
+
+[Ver vídeo](https://www.youtube.com/watch?v=cKEHPaF7qVk&feature=youtu.be).
 # Uso
 
 Actualmente en desarrollo.

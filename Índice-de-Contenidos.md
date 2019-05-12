@@ -70,6 +70,3 @@ Pero no solo ha cambiado la aplicación de Android, también se han realizado al
 [![Aplicación Final Salk](https://img.youtube.com/vi/cKEHPaF7qVk/0.jpg)](https://www.youtube.com/watch?v=cKEHPaF7qVk&feature=youtu.be)
 
 [Ver vídeo](https://www.youtube.com/watch?v=cKEHPaF7qVk&feature=youtu.be).
-# Uso
-
-Actualmente en desarrollo.
